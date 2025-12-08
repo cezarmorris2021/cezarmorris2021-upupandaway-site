@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Up Up & Away Lifestyle Co. – Lift Your Lifestyle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Up Up & Away Lifestyle Co. offers smoke accessories, vapes, lifestyle goods, novelties, and convenience products. Clean, modern, professional.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Up Up & Away Lifestyle Co.</h1>
+      <p>Lift Your Lifestyle.</p>
+
+      <nav class="nav">
+        <a href="#products">Products</a>
+        <a href="#deals">Deals</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Your Lifestyle. Elevated.</h2>
+      <p>
+        Smoke accessories. Vapes. Lifestyle goods.  
+        Up Up & Away provides a clean, modern retail experience with high-demand products and premium style.
+      </p>
+
+      <div class="cta-row">
+        <a href="#products" class="btn-primary">Shop Categories</a>
+        <a href="#contact" class="btn-outline">Message Us</a>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <h3>Product Categories</h3>
+
+      <div class="grid grid-3">
+
+        <div class="card">
+          <span class="badge">Smoke</span>
+          <h4>Accessories</h4>
+          <p>Glass, pipes, trays, grinders, torches, wraps.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge">Vapes</span>
+          <h4>Vape Goods</h4>
+          <p>Disposables, juice, batteries, chargers.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge">Lifestyle</span>
+          <h4>Merch & Apparel</h4>
+          <p>Hoodies, hats, bags, stickers, and branded wear.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge">Novelties</span>
+          <h4>Trending Items</h4>
+          <p>LEDs, anime merch, collectibles, unique gifts.</p>
+        </div>
+
+        <div class="card">
+          <span class="badge">Essentials</span>
+          <h4>Convenience Items</h4>
+          <p>Chargers, batteries, hygiene items, snacks.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="deals" class="section">
+      <h3>Special Deals</h3>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <h4>Buy 2 Get 1 Wraps</h4>
+          <p class="highlight">Daily Deal</p>
+        </div>
+
+        <div class="card">
+          <h4>Discounted Disposables</h4>
+          <p class="highlight">Weekly Rotation</p>
+        </div>
+
+        <div class="card">
+          <h4>Glass Bundle</h4>
+          <p class="highlight">Save Up To 25%</p>
+        </div>
+
+        <div class="card">
+          <h4>Merch Drop</h4>
+          <p class="highlight">Limited Edition Apparel</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h3>About Us</h3>
+      <p class="lead">
+        Up Up & Away Lifestyle Co. brings a fresh, professional approach to smoke shops  
+        and lifestyle retail. Our focus is quality, style, and customer experience.
+      </p>
+    </section>
+
+    <section id="contact" class="section">
+      <h3>Contact Us</h3>
+
+      <form action="https://formsubmit.co/UpUpAndAwayLifestyle@gmail.com" method="POST" class="card" style="padding:20px;">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New Inquiry – Up Up & Away">
+
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Message:</label>
+        <textarea name="message" rows="4" required></textarea>
+
+        <button class="btn-primary">Send Message</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> Up Up & Away Lifestyle Co.
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
